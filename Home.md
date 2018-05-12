@@ -1,0 +1,20 @@
+Welcome to the Windows-TaskSchedule wiki!
+----------------------------------------
+### 依赖项介绍
+  Topshelf  -----Windows服务 工具库 <br/>
+  Quartz.net  ------Quartz任务调度库，只用到了Cron表达式（设定触发条件），以及ScheduleFactory任务工厂类 <br/>
+  NLog  -----.net下的日志组件。 <br/>
+  Dapper  -----.net下优秀的轻量级ORM开源库（未来版本引入） <br/>
+  NewtonSoft.Json  -----json序列化开源库（未来版本引入） <br/>
+
+### 安装/卸载
+Windows.TaskSchedule\Tools文件夹下的install.bat
+
+### 配置
+位于 Windows.TaskSchedule\Config文件夹下
+* Jobs.config  ----计划任务
+* NLog.config  ----NLog，日志工具的配置项
+
+### 程序其他的自定义配置项（根目录下）
+* Windows.TaskSchedule.exe.config  -----自动服务根config文件
+* Windows.TaskSchedule.Extends.dll.config  -----Windows.TaskSchedule.Extends项目下的config文件
