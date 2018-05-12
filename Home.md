@@ -1,7 +1,7 @@
 Welcome to the Windows-TaskSchedule wiki!
 ----------------------------------------
 ### 依赖项介绍
-  .Net Framework 版本  >= 4.0,推荐使用 4.5.2
+  .Net Framework 版本  >= 4.0,推荐使用 4.5.2 <br/>
   Topshelf  -----Windows服务 工具库 <br/>
   Quartz.net  ------Quartz任务调度库，只用到了Cron表达式（设定触发条件），以及ScheduleFactory任务工厂类 <br/>
   NLog  -----.net下的日志组件。 <br/>
