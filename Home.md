@@ -10,6 +10,8 @@ Welcome to the Windows-TaskSchedule wiki!
 
 ### 安装/卸载
 Windows.TaskSchedule\Tools文件夹下的install.bat
+<br/>
+**注意：该脚本出现中文乱码的现象,请想办法另存为ANSI编码（CMD不支持UTF-8）** 
 
 ### 配置
 位于 Windows.TaskSchedule\Config文件夹下
