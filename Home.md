@@ -21,3 +21,7 @@ Windows.TaskSchedule\Tools文件夹下的install.bat
 ### 程序其他的自定义配置项（根目录下）
 * Windows.TaskSchedule.exe.config  -----自动服务根config文件
 * Windows.TaskSchedule.Extends.dll.config  -----Windows.TaskSchedule.Extends项目下的config文件
+
+### 有没有栗子可以吃啊？
+有的，请看Extend项目下的DemoJob类。
+或者点击这里：[DemoJob.cs](https://github.com/xujun4610/Windows-TaskSchedule/blob/master/Windows.TaskSchedule.Extends/DemoJob.cs)
