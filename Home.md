@@ -5,8 +5,8 @@ Welcome to the Windows-TaskSchedule wiki!
   Topshelf  -----Windows服务 工具库 <br/>
   Quartz.net  ------Quartz任务调度库，只用到了Cron表达式（设定触发条件），以及ScheduleFactory任务工厂类 <br/>
   NLog  -----.net下的日志组件。 <br/>
-  Dapper  -----.net下优秀的轻量级ORM开源库（未来版本引入） <br/>
-  NewtonSoft.Json  -----json序列化开源库（未来版本引入） <br/>
+  Dapper  -----.net下优秀的轻量级ORM开源库（未来版本引入,将作为web版本运行） <br/>
+  NewtonSoft.Json  -----json序列化开源库（未来版本引入，将作为web版本运行） <br/>
 
 ### 安装/卸载
 Windows.TaskSchedule\Tools文件夹下的install.bat
